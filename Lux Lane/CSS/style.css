@@ -1,0 +1,99 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 1px solid #333;
+}
+
+.logo img {
+    height: 80px;
+}
+
+/* MENU */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: darkblue;
+}
+
+/* BANNER */
+.banner {
+    height: 200px;
+    background: #ddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* MAIN WRAPPER */
+.main-wrapper {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 20%;
+    border: 1px solid #666;
+    padding: 15px;
+}
+
+.sidebar ul {
+    padding-left: 20px;
+}
+
+/* CONTENT (PRODUK SEJAJAR KE SAMPING) */
+.content {
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* PRODUK */
+.product {
+    border: 1px solid #333;
+    padding: 15px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 20px;
+    padding: 15px;
+    background: #eee;
+    text-align: center;
+}
